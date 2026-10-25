@@ -1,0 +1,4 @@
+{
+  "livePreview.serverRoot": "static",
+  "livePreview.defaultPreviewPath": "/static/index.html"
+}
